@@ -5,21 +5,21 @@
 class Mdpush < Formula
   desc "End-to-end encrypted markdown sharing for engineers and AI agents"
   homepage "https://www.mdpush.io"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mdpush-io/cli/releases/download/v0.1.0/mdpush_0.1.0_darwin_x86_64.tar.gz"
-      sha256 "1fb796e32e2ab7b77f24181c2d14ff7f042cd4fdcbca172481a9c40678d893fd"
+      url "https://github.com/mdpush-io/cli/releases/download/v0.1.1/mdpush_0.1.1_darwin_x86_64.tar.gz"
+      sha256 "0f7b91935f916f035f6e5523e22fb4485fe88d343ddad88868394aa072c198b6"
 
       define_method(:install) do
         bin.install "mdpush"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mdpush-io/cli/releases/download/v0.1.0/mdpush_0.1.0_darwin_arm64.tar.gz"
-      sha256 "47f4331dac924fee51c0d0c3552ea4d9473d441d16f8760f27a9ae3f91b3c2f1"
+      url "https://github.com/mdpush-io/cli/releases/download/v0.1.1/mdpush_0.1.1_darwin_arm64.tar.gz"
+      sha256 "be724ec1131562e5d9e2f089b6c9f74e9a5826630f324d168d90250a43f88f25"
 
       define_method(:install) do
         bin.install "mdpush"
@@ -29,15 +29,15 @@ class Mdpush < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mdpush-io/cli/releases/download/v0.1.0/mdpush_0.1.0_linux_x86_64.tar.gz"
-      sha256 "bae3fbde071f239f0b8f71c4cb8c0b6adc0ff3a4e55345b6bd6f26d6c73f7829"
+      url "https://github.com/mdpush-io/cli/releases/download/v0.1.1/mdpush_0.1.1_linux_x86_64.tar.gz"
+      sha256 "94c20920fb7d09bb80ae86170c493f6c89574051a5f4a5ee5fd833ddef2aedc9"
       define_method(:install) do
         bin.install "mdpush"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mdpush-io/cli/releases/download/v0.1.0/mdpush_0.1.0_linux_arm64.tar.gz"
-      sha256 "7e83a03e30ed4b473f0463c9d8d2528793af0fc20fbe5101ecb6dc13ba1ab96b"
+      url "https://github.com/mdpush-io/cli/releases/download/v0.1.1/mdpush_0.1.1_linux_arm64.tar.gz"
+      sha256 "508664a6db15fbfd44b1786f63a20281365ee4fa56bbc238ba36a1b1e3456a65"
       define_method(:install) do
         bin.install "mdpush"
       end
